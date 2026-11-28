@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-rl-study"
+version = "0.1.0"
+description = "A small reproducible web environment for agent reinforcement learning research"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "httpx>=0.27,<1",
+    "playwright>=1.49,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+webops-eval = "eval.harness:main"
+
+[tool.setuptools.packages.find]
+include = ["webops_gym*", "agent*", "rollout*", "eval*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "task_manifest_sha256": "0fbfb0cd3986e08723d3af9860b8f9630cfdc49de18a5ba63d04981481ed5349",
+  "settings": {
+    "split": "test",
+    "count_per_template": 4,
+    "samples": 2,
+    "seed": 0,
+    "max_steps": 12,
+    "policy": {
+      "name": "scripted",
+      "oracle": true,
+      "version": "v1"
+    }
+  },
+  "bootstrap": {
+    "unit": "task",
+    "confidence": 0.95,
+    "replicates": 2000,
+    "seed": 0
+  },
+  "overall": {
+    "num_tasks": 12,
+    "num_episodes": 24,
+    "samples_per_task": 2,
+    "strict_success": 1,
+    "strict_success_ci95": [
+      1.0,
+      1.0
+    ],
+    "pass@1": 1,
+    "mean_steps": 4.333333333333333,
+    "invalid_action_rate": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "total_tokens": 0,
+    "pass^n": {
+      "n": 2,
+      "value": 1
+    }
+  },
+  "per_template": {
+    "change_assignee": {
+      "num_tasks": 4,
+      "num_episodes": 8,
+      "samples_per_task": 2,
+      "strict_success": 1,
+      "strict_success_ci95": [
+        1.0,
+        1.0
+      ],
+      "pass@1": 1,
+      "mean_steps": 4.0,
+      "invalid_action_rate": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "total_tokens": 0,
+      "pass^n": {
+        "n": 2,
+        "value": 1
+      }
+    },
+    "change_status": {
+      "num_tasks": 4,
+      "num_episodes": 8,
+      "samples_per_task": 2,
+      "strict_success": 1,
+      "strict_success_ci95": [
+        1.0,
+        1.0
+      ],
+      "pass@1": 1,
+      "mean_steps": 4.0,
+      "invalid_action_rate": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "total_tokens": 0,
+      "pass^n": {
+        "n": 2,
+        "value": 1
+      }
+    },
+    "triage_issue": {
+      "num_tasks": 4,
+      "num_episodes": 8,
+      "samples_per_task": 2,
+      "strict_success": 1,
+      "strict_success_ci95": [
+        1.0,
+        1.0
+      ],
+      "pass@1": 1,
+      "mean_steps": 5.0,
+      "invalid_action_rate": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "total_tokens": 0,
+      "pass^n": {
+        "n": 2,
+        "value": 1
+      }
+    }
+  }
+}
