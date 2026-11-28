@@ -2,6 +2,12 @@
 
 > 목표: Agent의 행동 문제를 찾고, 가설을 세우고, environment·reward·eval을 직접 만든 뒤 SFT/RL로 학습하고, 결과를 분석해서 다음 training intervention을 설계하는 Agent Research Engineer가 되는 것.
 
+## 실행 우선순위 (2026-10-07)
+
+- 먼저 **웹 에이전트 환경·평가와 SFT/RL 비교 실험**을 진행한다. `tracker` 한 앱과 task 3종에서 첫 연구 사이클을 완성한 뒤 앱·실험 범위를 늘린다.
+- 이후 **GRPO/PPO 직접 구현으로 RL 원리를 학습**한다. 아래 Phase 번호는 기존 학습 계획이며, 실제 구현은 Phase 2의 최소 환경·eval → Phase 3의 SFT → Phase 5의 프레임워크 GRPO → Phase 1의 직접 구현 순서로 시작한다.
+- 현재 첫 환경·평가 구현과 실행 방법은 [README.md](README.md)에 있다. SFT/RL의 효과는 검증할 가설이며, 원하는 결론을 완료 기준으로 삼지 않는다.
+
 ---
 
 ## 0. 요약
